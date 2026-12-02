@@ -540,6 +540,11 @@
       {
         "advisory": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
         "issue": ""
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-3g3m-2fjr-6pw4",
+        "issue": "",
+        "comment": "Dev-only build tooling in vendored web-discovery-project; no runtime chain, no compatible fix"
       }
     ],
     "comments": []
