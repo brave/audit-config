@@ -536,6 +536,10 @@
       {
         "advisory": "https://github.com/advisories/GHSA-v674-7268-hvqh",
         "issue": ""
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+        "issue": ""
       }
     ],
     "comments": []
