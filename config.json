@@ -540,6 +540,10 @@
       {
         "advisory": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
         "issue": ""
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-j7r2-xppq-m353",
+        "issue": "https://github.com/brave/brave-browser/issues/62437"
       }
     ],
     "comments": []
