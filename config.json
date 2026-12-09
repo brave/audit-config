@@ -246,6 +246,18 @@
         "advisory": "RUSTSEC-2026-0620",
         "issue": "https://github.com/brave/brave-browser/issues/62292",
         "comment": "See https://github.com/brave/brave-core/pull/42190"
+      },
+      {
+        "advisory": "RUSTSEC-2026-0649",
+        "comment": "https://bravesoftware.slack.com/archives/C8ZJB9F9B/p1796758486003389?thread_ts=1796411152.580329&cid=C8ZJB9F9B"
+      },
+      {
+        "advisory": "RUSTSEC-2026-0650",
+        "comment": "https://bravesoftware.slack.com/archives/C8ZJB9F9B/p1796758486003389?thread_ts=1796411152.580329&cid=C8ZJB9F9B"
+      },
+      {
+        "advisory": "RUSTSEC-2026-0659",
+        "comment": "https://bravesoftware.slack.com/archives/C8ZJB9F9B/p1796758486003389?thread_ts=1796411152.580329&cid=C8ZJB9F9B"
       }
     ],
     "npm": [
