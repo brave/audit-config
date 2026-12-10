@@ -561,6 +561,11 @@
         "advisory": "https://github.com/advisories/GHSA-9j36-46c5-8qff",
         "issue": "https://github.com/brave/brave-browser/issues/62669",
         "comment": "Dev/build tooling chains only (storybook/renderkid in brave-core, style-loader/svgo in leo, web-ext/addons-linter plus linkedom with first-party selectors in WDP). No safe upgrade: css-what 8.1.0 is a major and css-select@5/6 pin ^6/^7; no css-select release consumes ^8."
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-2xp8-p559-r942",
+        "issue": "https://github.com/brave/brave-browser/issues/62668",
+        "comment": "Dev/build tooling chains only (storybook/renderkid in brave-core, style-loader/svgo in leo, web-ext/addons-linter plus linkedom with first-party selectors in WDP). No safe upgrade: css-what 8.1.0 is a major and css-select@5/6 pin ^6/^7; no css-select release consumes ^8."
       }
     ],
     "comments": []
