@@ -258,6 +258,10 @@
       {
         "advisory": "RUSTSEC-2026-0659",
         "comment": "https://bravesoftware.slack.com/archives/C8ZJB9F9B/p1796758486003389?thread_ts=1796411152.580329&cid=C8ZJB9F9B"
+      },
+      {
+        "advisory": "RUSTSEC-2026-0387",
+        "issue": "https://github.com/brave/brave-browser/issues/62860"
       }
     ],
     "npm": [
