@@ -587,6 +587,10 @@
       {
         "advisory": "https://github.com/advisories/GHSA-gvwc-5hr5-44p8",
         "issue": "https://github.com/brave/brave-browser/issues/63069"
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-5v8x-rm7w-m4c7",
+        "issue": "https://github.com/brave/brave-browser/issues/63067"
       }
     ],
     "comments": []
