@@ -591,6 +591,10 @@
       {
         "advisory": "https://github.com/advisories/GHSA-5v8x-rm7w-m4c7",
         "issue": "https://github.com/brave/brave-browser/issues/63067"
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-7pqp-3q23-mwr8",
+        "issue": "https://github.com/brave/brave-browser/issues/63068"
       }
     ],
     "comments": []
