@@ -595,6 +595,34 @@
       {
         "advisory": "https://github.com/advisories/GHSA-7pqp-3q23-mwr8",
         "issue": "https://github.com/brave/brave-browser/issues/63068"
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-42h4-gpjh-8xhf",
+        "issue": "https://github.com/brave/brave-browser/issues/63106"
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-f3vc-4w2g-4762",
+        "issue": "https://github.com/brave/brave-browser/issues/63107"
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-5pwf-qwq7-cwxj",
+        "issue": "https://github.com/brave/brave-browser/issues/63108"
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-pvqx-4ghw-x6gp",
+        "issue": "https://github.com/brave/brave-browser/issues/63109"
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-6746-99mh-37fc",
+        "issue": "https://github.com/brave/brave-browser/issues/63111"
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-67qx-9g9r-35qr",
+        "issue": "https://github.com/brave/brave-browser/issues/63112"
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-qx47-vpjg-465w",
+        "issue": "https://github.com/brave/brave-browser/issues/63113"
       }
     ],
     "comments": []
