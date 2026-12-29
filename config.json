@@ -623,6 +623,41 @@
       {
         "advisory": "https://github.com/advisories/GHSA-qx47-vpjg-465w",
         "issue": "https://github.com/brave/brave-browser/issues/63113"
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-4f24-j528-49r3",
+        "issue": "https://github.com/brave/brave-browser/issues/63215",
+        "comment": "not reachable: node-forge is only pulled in by vendor/web-discovery-project dev deps (web-ext > @devicefarmer/adbkit), which uses it solely to parse ADB RSA public keys (pki.rsa.setPublicKey, md5) when targeting Firefox for Android. No X.509 parsing/verification or forge.http is used, and WDP only runs web-ext against chromium."
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-8vcw-c7rf-mfwq",
+        "issue": "https://github.com/brave/brave-browser/issues/63216",
+        "comment": "not reachable: node-forge is only pulled in by vendor/web-discovery-project dev deps (web-ext > @devicefarmer/adbkit), which uses it solely to parse ADB RSA public keys (pki.rsa.setPublicKey, md5) when targeting Firefox for Android. No X.509 parsing/verification or forge.http is used, and WDP only runs web-ext against chromium."
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-v27q-xm59-5w47",
+        "issue": "https://github.com/brave/brave-browser/issues/63217",
+        "comment": "not reachable: node-forge is only pulled in by vendor/web-discovery-project dev deps (web-ext > @devicefarmer/adbkit), which uses it solely to parse ADB RSA public keys (pki.rsa.setPublicKey, md5) when targeting Firefox for Android. No X.509 parsing/verification or forge.http is used, and WDP only runs web-ext against chromium."
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-j9p8-jr9h-jf4f",
+        "issue": "https://github.com/brave/brave-browser/issues/63218",
+        "comment": "not reachable: node-forge is only pulled in by vendor/web-discovery-project dev deps (web-ext > @devicefarmer/adbkit), which uses it solely to parse ADB RSA public keys (pki.rsa.setPublicKey, md5) when targeting Firefox for Android. No X.509 parsing/verification or forge.http is used, and WDP only runs web-ext against chromium."
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-9qhm-wq3j-j774",
+        "issue": "https://github.com/brave/brave-browser/issues/63219",
+        "comment": "not reachable: node-forge is only pulled in by vendor/web-discovery-project dev deps (web-ext > @devicefarmer/adbkit), which uses it solely to parse ADB RSA public keys (pki.rsa.setPublicKey, md5) when targeting Firefox for Android. No X.509 parsing/verification or forge.http is used, and WDP only runs web-ext against chromium."
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr",
+        "issue": "https://github.com/brave/brave-browser/issues/63220",
+        "comment": "not reachable: node-forge is only pulled in by vendor/web-discovery-project dev deps (web-ext > @devicefarmer/adbkit), which uses it solely to parse ADB RSA public keys (pki.rsa.setPublicKey, md5) when targeting Firefox for Android. No X.509 parsing/verification or forge.http is used, and WDP only runs web-ext against chromium."
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-cr65-7wx4-q5vw",
+        "issue": "https://github.com/brave/brave-browser/issues/63221",
+        "comment": "not reachable: node-forge is only pulled in by vendor/web-discovery-project dev deps (web-ext > @devicefarmer/adbkit), which uses it solely to parse ADB RSA public keys (pki.rsa.setPublicKey, md5) when targeting Firefox for Android. No X.509 parsing/verification or forge.http is used, and WDP only runs web-ext against chromium."
       }
     ],
     "comments": []
