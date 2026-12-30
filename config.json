@@ -708,6 +708,10 @@
         "advisory": "https://github.com/advisories/GHSA-xwg2-h89f-j6f4",
         "issue": "https://github.com/brave/brave-browser/issues/63262",
         "comment": "no fix available: html-minifier-terser <=8.0.0 (latest) is affected. Only pulled in via @storybook/react-webpack5 > @storybook/builder-webpack5 > html-webpack-plugin (latest 5.6.8 still requires ^6.0.2), a dev-only tool that minifies Storybook HTML built from our own components, not untrusted input."
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-xmcr-vgrj-vxj8",
+        "issue": "https://github.com/brave/brave-browser/issues/63254"
       }
     ],
     "comments": []
