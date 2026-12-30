@@ -262,6 +262,16 @@
       {
         "advisory": "RUSTSEC-2026-0387",
         "issue": "https://github.com/brave/brave-browser/issues/62860"
+      },
+      {
+        "advisory": "RUSTSEC-2026-0729",
+        "issue": "https://github.com/brave/brave-browser/issues/63230",
+        "comment": "not reachable: tiny_http 0.12.0 is only pulled in by tools/crates via wasm-bindgen-cli > rouille, which is used solely by the wasm-bindgen-test-runner binary (local test server). tools/crates/BUILD.gn only uses the wasm-bindgen executable, so tiny_http never serves requests."
+      },
+      {
+        "advisory": "RUSTSEC-2026-0730",
+        "issue": "https://github.com/brave/brave-browser/issues/63229",
+        "comment": "not reachable: tiny_http 0.12.0 is only pulled in by tools/crates via wasm-bindgen-cli > rouille, which is used solely by the wasm-bindgen-test-runner binary (local test server). tools/crates/BUILD.gn only uses the wasm-bindgen executable, so tiny_http never serves requests."
       }
     ],
     "npm": [
