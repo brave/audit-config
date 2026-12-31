@@ -712,6 +712,10 @@
       {
         "advisory": "https://github.com/advisories/GHSA-rx28-c24h-x234",
         "issue": "https://github.com/brave/brave-browser/issues/63287"
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-hvfg-x766-5wj9",
+        "issue": "https://github.com/brave/brave-browser/issues/63267"
       }
     ],
     "comments": []
