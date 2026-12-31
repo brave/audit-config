@@ -720,6 +720,10 @@
       {
         "advisory": "https://github.com/advisories/GHSA-w7p6-25gg-jppr",
         "issue": "https://github.com/brave/brave-browser/issues/63292"
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-25qv-j4h4-x525",
+        "issue": "https://github.com/brave/brave-browser/issues/63298"
       }
     ],
     "comments": []
