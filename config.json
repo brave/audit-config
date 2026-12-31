@@ -728,6 +728,26 @@
       {
         "advisory": "https://github.com/advisories/GHSA-8862-65x6-997w",
         "issue": "https://github.com/brave/brave-browser/issues/63296"
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-ph72-6qx5-m2gq",
+        "issue": "https://github.com/brave/brave-browser/issues/63291",
+        "comment": "Dev-only build/test tooling (jest, test-exclude, rimraf, stylus in brave-core; rimraf@5 via broccoli quick-temp in WDP); never shipped. Bug only affects `ignore` patterns with includeChildMatches:false and glob chars in a directory name; no consumer sets includeChildMatches. Fix (15.0.5) is a major bump from the pinned glob 14 / glob 10."
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-c2rc-mfgr-7g6v",
+        "issue": "https://github.com/brave/brave-browser/issues/63288",
+        "comment": "Dev-only build/test tooling (jest, test-exclude, rimraf, stylus in brave-core; rimraf@5 via broccoli quick-temp in WDP); never shipped. Bug only affects `ignore` patterns with an absolute ignore and a root path containing a literal backslash on POSIX; no consumer sets root, paths come from our own checkout."
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-hp5p-9wvv-f553",
+        "issue": "https://github.com/brave/brave-browser/issues/63289",
+        "comment": "Dev-only build/test tooling (jest, test-exclude, rimraf, stylus in brave-core; rimraf@5 via broccoli quick-temp in WDP); never shipped. Bug only affects `ignore` patterns with an absolute ignore, braces in root and windowsPathsNoEscape; no consumer sets root or windowsPathsNoEscape."
+      },
+      {
+        "advisory": "https://github.com/advisories/GHSA-w4g8-mp59-hhc3",
+        "issue": "https://github.com/brave/brave-browser/issues/63295",
+        "comment": "Dev-only build/test tooling (jest, test-exclude, rimraf, stylus in brave-core; rimraf@5 via broccoli quick-temp in WDP); never shipped. Bug only lets glob walk into dirs that `ignore` should prune; results are still filtered (test-exclude re-checks shouldInstrument) and paths come from our own checkout. Fix (15.0.14) is a major bump from the pinned glob 14 / glob 10."
       }
     ],
     "comments": []
